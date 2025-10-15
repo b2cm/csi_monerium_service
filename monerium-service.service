@@ -1,0 +1,13 @@
+[Unit]
+Description=running the monerium-service nodejs application
+After=network.target
+
+[Service]
+Type=simple
+User=www-data
+WorkingDirectory=/opt/monerium-service
+ExecStart=/usr/local/bin/node server.js
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

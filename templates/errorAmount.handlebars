@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Information TrainDelay Absicherung</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+    .section {
+      background-color: #f2f2f2;
+      padding: 20px;
+      margin-bottom: 20px;
+      margin-top: 20px;
+      border-radius: 5px;
+    }
+    h2 {
+      color: #333;
+      margin-bottom: 10px;
+      margin-top: 0px;
+    }
+    h3, h1 {
+      color: #333;
+      margin-bottom: 0px;
+      margin-top: 0px;
+    }
+    .tiny {
+      margin-bottom: 20px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Hallo,</h1>
+  <h3>deine Buchung bei Train Delay konnte leider nicht ausgeführt werden, da der überwiesene Zahlungsbetrag nicht korrekt war. Wir werden dir den vollständigen Betrag umgehend zurückerstatten.</h3>
+  
+  <div class="section">
+    <h2>🚄 Buchungsdetails</h2>
+    <p>
+      von: <strong>{{origin}}</strong><br>
+      Abfahrt: <strong>{{departureDate}}</strong> um <strong>{{departureTime}}</strong><br>
+    </p>
+    <p>
+      nach: <strong>{{destination}}</strong><br>
+      Ankunft: <strong>{{arrivalDate}}</strong> um <strong>{{arrivalTime}}</strong><br>
+    </p>
+    <p>
+      <div>ID:  <strong>{{id}}</strong></div>
+    </p>
+  </div>
+  <div class="section">
+    <h2>💶 Zahlungsdetails</h2>
+    <p>
+      Kaufpreis der Absicherung: <strong>{{price}},00 €</strong>
+    </p>
+  
+  </div>
+  <div class="section">
+    <h2>❓ Wie geht es weiter?</h2>
+    <p>Du erhältst den überwiesenen Zahlungsbetrag zurück. Je nach Bank, kann dies etwas Zeit in Anspruch nehmen. Du kannst jederzeit eine neue Absicherung beantragen. Achte dabei auf den korrekten Betrag und Verwendungszweck, damit wir deine Zahlung zuordnen können.</p>
+    <p>
+      Vielen Dank für die Nutzung von Train Delay!
+    </p>
+  </div>
+</body>
+</html>
